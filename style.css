@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(./assets/dark.png);
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: aliceblue;
+}
+.logo, .picone{
+    width: 25%;
+    height: 25%;
+    padding-left: 15px;
+}
+.lists{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.usflag, .usa{
+    width: 10%;
+    height: 10%;
+    padding-top: 22px;
+    padding-left: 80px;
+}
+.coins, .gold{
+     width: 10%;
+    height: 10%;
+    padding-top: 22px;
+    padding-left: 50px;
+}
+.mybooking{
+    padding-top: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.mypic, .myimage{
+    width: 15%;
+    height: 15%;
+    border-radius: 50%;
+    padding-top: 12px;
+    padding-left: 65px;
+}
+
+.hone{
+    color: aliceblue;
+    font-size: 25px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 120px;
+}
+.htwo{
+    text-align: center;
+    color: rgb(197, 227, 255);
+    font-size: 25px;
+    padding-top: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+}
+.para{
+    text-align: center;
+    padding-top: 25px;
+    color: aliceblue;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.social{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(70, 67, 67);
+    margin-top: 5%;
+}
+.heading{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    color: aliceblue;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+    padding-left: 43%;
+    padding-top: 5px;
+    color: aliceblue;
+}
+@media (max-width: 768px){
+    .nav{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .logo img{
+        width: 90px;
+        height: auto;
+        padding-left: 0;
+    }
+
+    .lists{
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .usflag,
+    .coins,
+    .mybooking,
+    .mypic{
+        padding-left: 0;
+        padding-top: 5px;
+        font-size: 14px;
+    }
+
+    .usa,
+    .gold,
+    .myimage{
+        width: 25px;
+        height: 25px;
+    }
+    .hone{
+        font-size: 18px;
+        padding-top: 80px;
+    }
+
+    .htwo{
+        font-size: 20px;
+    }
+
+    .para{
+        font-size: 14px;
+        padding: 15px 12px;
+        line-height: 1.6;
+    }
+
+    .para br{
+        display: none;
+    }
+    .social{
+        margin-top: 40px;
+        padding-bottom: 20px;
+    }
+
+    .heading{
+        font-size: 18px;
+        padding-top: 10px;
+    }
+
+    .icons{
+        padding-left: 0;
+        justify-content: center;
+        font-size: 26px;
+    }
+}
